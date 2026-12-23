@@ -4,6 +4,8 @@ multicam-af is an auto-director for OBS Studio on macOS: with two or more camera
 
 Started Tue 13 Oct 2026 as a private tool. This public copy was cleaned up and published, with a fresh history, on Wed 23 Dec 2026.
 
+![A small script feeds made-up face scores to the real switching rules: turn to the other camera and it cuts, glance away and it does not, pick a scene yourself and it waits.](docs/demo.svg)
+
 **Status: not yet run against a real OBS.** The switching and setup logic is tested against a fake OBS. See [Known gaps](#known-gaps) before relying on it in a call.
 
 ## Requirements
